@@ -25,7 +25,6 @@ public class Building_tools implements ModInitializer {
 		PlatformCMD.register();
 		SkyscraperCommand.register();
 		BuildTunnel.register();
-		;
 
 	}
 }
